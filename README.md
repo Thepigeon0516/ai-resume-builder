@@ -1,4 +1,4 @@
-# PigeonForge CV
+# AI Resume Builder
 
 A full-stack desktop resume builder packaged with Electron. It lets you keep a database of your career history, create tailored resumes by selecting only the entries relevant to a specific role, improve bullet points with Google Gemini, and export PDFs.
 
@@ -7,15 +7,15 @@ A full-stack desktop resume builder packaged with Electron. It lets you keep a d
 - **Local Database:** Store and manage jobs, responsibilities, skills, certifications, and awards in a local 5-table SQLite database that is automatically initialized on first launch.
 - **Role-Specific Resume Assembly:** Use checkboxes to generate a tailored resume preview without manually editing a master document.
 - **AI Bullet-Point Improvement:** Send drafted job responsibilities to the backend Google Gemini endpoint (`/api/review`) and choose to apply the suggested rewrite or keep your original text.
-- **Print-to-PDF Styling:** Custom `@media print` and `@page` rules strip UI chrome and format the generated resume cleanly to be exported to PDF.
+- **Print-to-PDF Styling:** The generated resume is formatted and styled to be exported to PDF.
 - **Desktop App:** Launches the local Express server and frontend inside an Electron window.
 
 ## Tech Stack
 
 - **Desktop:** Electron
-- **Backend:** Node.js, Express , SQLite, `dotenv`
+- **Backend:** Node.js, Express, SQLite, `dotenv`
 - **AI Integration:** Google Gemini API (`@google/genai`, `gemini-3-flash-preview`)
-- **Frontend:** Vanilla JavaScript, HTML, CSS, Bootstrap , SweetAlert
+- **Frontend:** Vanilla JavaScript, HTML, CSS, Bootstrap, SweetAlert
 
 ## Project Structure
 
@@ -30,6 +30,7 @@ A full-stack desktop resume builder packaged with Electron. It lets you keep a d
 │   └── images/          # Logo/favicon
 ├── .env.example         # Environment variable template
 └── package.json
+```
 
 ## Getting Started
 
@@ -42,8 +43,8 @@ A full-stack desktop resume builder packaged with Electron. It lets you keep a d
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git)
-   cd YOUR-REPO-NAME
+   git clone https://github.com/Thepigeon0516/ai-resume-builder.git
+   cd ai-resume-builder
    ```
 
 2. **Install dependencies:**
